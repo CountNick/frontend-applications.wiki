@@ -5,4 +5,4 @@
 ## 2 - Concept
 
 * ### [2.1 - _Data exploration_](https://github.com/CountNick/frontend-applications/wiki/2.1-Data-Exploration)
-
+* ### [2.2 - _Ideation_](https://github.com/CountNick/frontend-applications/wiki/2.2-Ideation)
