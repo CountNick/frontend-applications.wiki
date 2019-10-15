@@ -1,8 +1,8 @@
 # Contents
 
-## [1 - Introduction](linktointro)
+## [1 - Introduction](https://github.com/CountNick/frontend-applications/wiki/1---Introduction)
 
 ## 2 - Concept
 
-* ### [2.1 - _Data exploration_](link)
+* ### [2.1 - _Data exploration_](https://github.com/CountNick/frontend-applications/wiki/2.1-Data-Exploration)
 
