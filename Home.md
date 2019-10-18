@@ -6,11 +6,11 @@
 
 * ### [_2.1 - Research through data_](https://github.com/CountNick/frontend-applications/wiki/2.1-Data-Exploration)
 * ### [_2.2 - Ideation_](https://github.com/CountNick/frontend-applications/wiki/2.2-Ideation)
-* ### [_2.3 - Moodboard_]()
-* ### [_2.4 - Concept_]()
+* ### [_2.3 - Moodboard_](https://github.com/CountNick/frontend-applications/wiki/2.3-Moodboard)
+* ### [_2.4 - Concept_](https://github.com/CountNick/frontend-applications/wiki/2.4-Concept)
 
 ## 3.0 - Framework
-* ### [_3.1 - Framework_](link)
+* ### [_3.1 - Framework_](https://github.com/CountNick/frontend-applications/wiki/3.1-Framework)
 
 ## 4.0 - Weekly diary
 * ### [_4.1 - Week 1_](https://github.com/CountNick/frontend-applications/wiki/Week-1)
