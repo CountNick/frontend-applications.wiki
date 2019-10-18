@@ -6,7 +6,7 @@ At the start of the week i did some brainstorming on my concept. After taking a 
 
 ![Ember logo](https://www.google.com/url?sa=i&source=images&cd=&ved=2ahUKEwiupsronKXlAhUDY1AKHWLPANkQjRx6BAgBEAQ&url=https%3A%2F%2Femberjs.com%2Flogos%2F&psig=AOvVaw29AVNOKoJCuoBpWGqbeAoj&ust=1571468039872207)
 
-I did the Ember tutorial to get familiar with Ember. After building the tutorial website i decided to start over and start making my concept site from scratch. I set up some of the routes and templates my app will need. I filled some of the templates with mockup data to work with for now. After this i tried to deploy my app to Heroku which succeeded, so i don't have to worry about that anymore.
+I did the Ember tutorial to get familiar with Ember. After building the tutorial website i decided to start over and start making my concept site from scratch. I set up some of the routes and templates my app will need. I filled some of the templates with mockup data to work with for now. After setting up the "boilerplate" for my app i pushed my first commits to my github repo. After this i tried to deploy my app to Heroku which succeeded, so i don't have to worry about that anymore.
 
 # SPARQL
 
@@ -30,4 +30,8 @@ After the lecture we got from Ivo i started to try writing a query to get all mu
 
 
 ![SPARQL table](https://imgur.com/a/bCL6Xgx)
+
+# Conclusion
+
+At the start of this week i wasn't sure whether things would work out and wheter i would be on s
 
