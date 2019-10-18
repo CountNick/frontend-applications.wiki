@@ -33,5 +33,5 @@ After the lecture we got from Ivo i started to try writing a query to get all mu
 
 # Conclusion
 
-At the start of this week i wasn't sure whether things would work out and wheter i would be on s
+At the start of this week i wasn't sure whether things would work out and whether i would be on s
 
