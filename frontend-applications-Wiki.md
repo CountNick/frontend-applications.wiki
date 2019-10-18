@@ -10,4 +10,4 @@
 ## 3.0 - Framework
 * ### [3.1 - Framework](link)
 
-## [4.0 - Daily diary]()
+## [4.0 - Weekly diary](https://github.com/CountNick/frontend-applications/wiki/Week-1)
