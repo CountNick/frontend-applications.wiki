@@ -29,7 +29,7 @@ After the lecture we got from Ivo i started to try writing a query to get all mu
 `}`
 
 
-![SPARQL table](https://imgur.com/a/bCL6Xgx)
+![SPARQL table](https://i.imgur.com/fxuXqVA.png)
 
 # Conclusion
 
