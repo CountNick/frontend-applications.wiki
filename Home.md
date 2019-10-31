@@ -4,7 +4,7 @@
 
 ## 2 - Concept
 
-* ### [_2.1 - Research through data_](https://github.com/CountNick/frontend-applications/wiki/2.1-Data-Exploration)
+* ### [_2.1 - Research through data_](https://github.com/CountNick/frontend-applications/wiki/2.1-Research-through-data)
 * ### [_2.2 - Ideation_](https://github.com/CountNick/frontend-applications/wiki/2.2-Ideation)
 * ### [_2.3 - Moodboard_](https://github.com/CountNick/frontend-applications/wiki/2.3-Moodboard)
 * ### [_2.4 - Concept_](https://github.com/CountNick/frontend-applications/wiki/2.4-Concept)
