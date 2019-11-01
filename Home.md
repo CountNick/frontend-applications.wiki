@@ -11,7 +11,6 @@
 
 ## 3.0 - Framework
 * ### [_3.1 - Framework_](https://github.com/CountNick/frontend-applications/wiki/3.1-Framework)
-* ### [_3.2 - Setting up Ember_](https://github.com/CountNick/frontend-applications/wiki/3.1-Framework)
 
 ## 4.0 - Weekly diary
 * ### [_4.1 - Week 1_](https://github.com/CountNick/frontend-applications/wiki/Week-1)
