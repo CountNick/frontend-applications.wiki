@@ -15,3 +15,7 @@
 ## 4.0 - Weekly diary
 * ### [_4.1 - Week 1_](https://github.com/CountNick/frontend-applications/wiki/Week-1)
 * ### [_4.2 - Week 2_](https://github.com/CountNick/frontend-applications/wiki/Week-2)
+
+## Credits
+
+I would like to thank [Eyob](https://github.com/EyobDejene?tab=repositories) and [Chazz](https://github.com/Chazzers) who helped me out when times were hard. I also would like to thank Laurens for the examples on the SPARQL data fetch
